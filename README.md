@@ -596,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Manacher
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/SanketKumarKar/Leet-Code/tree/master/0005-longest-palindromic-substring) |
 | [1960-maximum-product-of-the-length-of-two-palindromic-substrings](https://github.com/SanketKumarKar/Leet-Code/tree/master/1960-maximum-product-of-the-length-of-two-palindromic-substrings) |
 ## Palindromic Tree
 |  |
