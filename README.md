@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0274-h-index](https://github.com/SanketKumarKar/Leet-Code/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/SanketKumarKar/Leet-Code/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/SanketKumarKar/Leet-Code/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0322-coin-change](https://github.com/SanketKumarKar/Leet-Code/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/SanketKumarKar/Leet-Code/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/SanketKumarKar/Leet-Code/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0518-coin-change-ii) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/SanketKumarKar/Leet-Code/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/SanketKumarKar/Leet-Code/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/SanketKumarKar/Leet-Code/tree/master/0322-coin-change) |
 | [0435-non-overlapping-intervals](https://github.com/SanketKumarKar/Leet-Code/tree/master/0435-non-overlapping-intervals) |
 | [0516-longest-palindromic-subsequence](https://github.com/SanketKumarKar/Leet-Code/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0518-coin-change-ii) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/SanketKumarKar/Leet-Code/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/SanketKumarKar/Leet-Code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/SanketKumarKar/Leet-Code/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/SanketKumarKar/Leet-Code/tree/master/0322-coin-change) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SanketKumarKar/Leet-Code/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SanketKumarKar/Leet-Code/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Sorting
@@ -636,9 +639,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/SanketKumarKar/Leet-Code/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/SanketKumarKar/Leet-Code/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
