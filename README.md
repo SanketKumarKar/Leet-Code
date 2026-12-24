@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/SanketKumarKar/Leet-Code/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/SanketKumarKar/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/SanketKumarKar/Leet-Code/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/SanketKumarKar/Leet-Code/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SanketKumarKar/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/SanketKumarKar/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SanketKumarKar/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/SanketKumarKar/Leet-Code/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/SanketKumarKar/Leet-Code/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/SanketKumarKar/Leet-Code/tree/master/0136-single-number) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/SanketKumarKar/Leet-Code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Counting
@@ -530,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/SanketKumarKar/Leet-Code/tree/master/0037-sudoku-solver) |
 | [0047-permutations-ii](https://github.com/SanketKumarKar/Leet-Code/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/SanketKumarKar/Leet-Code/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/SanketKumarKar/Leet-Code/tree/master/0078-subsets) |
 ## Bubble Sort
 |  |
 | ------- |
